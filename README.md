@@ -386,6 +386,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/danielnieuwerf/LeetcodeSubmissions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/danielnieuwerf/LeetcodeSubmissions/tree/master/0209-minimum-size-subarray-sum) |
 | [0275-h-index-ii](https://github.com/danielnieuwerf/LeetcodeSubmissions/tree/master/0275-h-index-ii) |
+| [0278-first-bad-version](https://github.com/danielnieuwerf/LeetcodeSubmissions/tree/master/0278-first-bad-version) |
 | [0611-valid-triangle-number](https://github.com/danielnieuwerf/LeetcodeSubmissions/tree/master/0611-valid-triangle-number) |
 | [0731-my-calendar-ii](https://github.com/danielnieuwerf/LeetcodeSubmissions/tree/master/0731-my-calendar-ii) |
 | [0732-my-calendar-iii](https://github.com/danielnieuwerf/LeetcodeSubmissions/tree/master/0732-my-calendar-iii) |
@@ -684,4 +685,8 @@
 | ------- |
 | [0022-generate-parentheses](https://github.com/danielnieuwerf/LeetcodeSubmissions/tree/master/0022-generate-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/danielnieuwerf/LeetcodeSubmissions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/danielnieuwerf/LeetcodeSubmissions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
